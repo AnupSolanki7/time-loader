@@ -1,0 +1,12 @@
+.timer {
+  .gradient-blue {
+    background: #020024;
+    background: linear-gradient(
+      90deg,
+      rgb(61, 110, 233) 25%,
+      rgba(0, 212, 255, 1) 100%
+    );
+    filter: blur(2px);
+    transition: ease;
+  }
+}
